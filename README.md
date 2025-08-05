@@ -1,1 +1,1 @@
-# curriculo
+# curriculo_mobile
